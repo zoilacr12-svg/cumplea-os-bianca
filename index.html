@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b1c">
+  <meta name="description" content="Invitación especial al cumpleaños de Biannca.">
+  <title>Una noche para brillar | Biannca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="invitation">
+    <div class="topline"><span></span> UNA CELEBRACIÓN ESPECIAL <span></span></div>
+    <div class="sparkle sparkle-a">✦</div>
+    <div class="sparkle sparkle-b">✧</div>
+
+    <section class="hero">
+      <p class="eyebrow">Estás cordialmente invitado/a</p>
+      <h1>Biannca</h1>
+      <p class="turning">celebra una nueva vuelta al sol</p>
+      <div class="age"><span>30</span><small>AÑOS</small></div>
+      <p class="intro">Una noche mágica, llena de alegría, música y momentos inolvidables.<br>¡Será un honor compartirla contigo!</p>
+    </section>
+
+    <div class="ornament"><i></i><span>✧</span><i></i></div>
+
+    <section class="details" aria-label="Detalles del evento">
+      <div class="detail">
+        <span class="detail-icon">✧</span>
+        <p class="detail-label">FECHA</p>
+        <p class="detail-main">Sábado</p>
+        <p class="detail-sub">16 de enero de 2027</p>
+      </div>
+      <div class="detail">
+        <span class="detail-icon">◷</span>
+        <p class="detail-label">HORA</p>
+        <p class="detail-main">7:30 p. m.</p>
+        <p class="detail-sub">Te esperamos puntualmente</p>
+      </div>
+      <div class="detail">
+        <span class="detail-icon">⌖</span>
+        <p class="detail-label">LUGAR</p>
+        <p class="detail-main">Jardín Las Palmeras</p>
+        <p class="detail-sub">Av. Los Cedros 245 · Puerto Maldonado</p>
+      </div>
+    </section>
+
+    <section class="dresscode">
+      <span>✦</span>
+      <p><b>CÓDIGO DE VESTIMENTA</b><br>Elegante · Toque de dorado</p>
+      <span>✦</span>
+    </section>
+
+    <section class="rsvp">
+      <p class="rsvp-title">Tu presencia hará esta noche aún más especial</p>
+      <a class="rsvp-button" href="https://wa.me/?text=Hola%2C%20confirmo%20mi%20asistencia%20al%20cumplea%C3%B1os%20de%20Biannca." target="_blank" rel="noopener">CONFIRMAR ASISTENCIA <span>↗</span></a>
+      <p class="rsvp-note">Confirma antes del 10 de enero</p>
+    </section>
+
+    <footer>CON CARIÑO, <strong>BIANNCA</strong> <span>✦</span></footer>
+  </main>
+
+  <button class="sound-toggle" id="fireworksToggle" type="button" aria-pressed="true" title="Activar o pausar fuegos artificiales">
+    <span class="toggle-dot"></span><span id="toggleText">Fuegos artificiales: activos</span>
+  </button>
+  <script src="js/fireworks.js"></script>
+</body>
+</html>
